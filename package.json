@@ -11,7 +11,7 @@
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
     "@supabase/supabase-js": "^2.106.0",
-    "babel-preset-expo": "54.0.10",
+    "babel-preset-expo": "~54.0.10",
     "expo": "~54.0.33",
     "expo-constants": "~18.0.13",
     "expo-secure-store": "~15.0.8",
@@ -20,6 +20,7 @@
     "nativewind": "^4.2.4",
     "react": "19.1.0",
     "react-native": "0.81.5",
+    "react-native-get-random-values": "^2.0.0",
     "react-native-quick-sqlite": "^8.2.7",
     "react-native-safe-area-context": "~5.6.0",
     "react-native-svg": "15.12.1",
@@ -27,7 +28,7 @@
   },
   "devDependencies": {
     "@types/react": "~19.1.0",
-    "babel-preset-expo": "^55.0.21",
+    "babel-preset-expo": "~54.0.10",
     "typescript": "~5.9.2"
   },
   "overrides": {
