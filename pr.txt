@@ -1,0 +1,1 @@
+Selanjutnya, beri tahu saya langkah apa yang ingin Anda lanjutkan (mis. konfigurasi NativeWind, setup Supabase client, atau inisialisasi skema SQLite).
